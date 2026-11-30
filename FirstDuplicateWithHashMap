@@ -8,8 +8,6 @@ public class FirstDuplicateWithHashMap {
 
 
 
-
-
         for (int key : arr) {
             if (map.containsKey(key)) {
                 System.out.println(
